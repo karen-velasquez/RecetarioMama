@@ -1,0 +1,88 @@
+{
+  "name": "Las Recetas de Mamá",
+  "short_name": "Recetas",
+  "description": "Un recetario digital con las recetas más queridas y tradicionales de la familia",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf6f1",
+  "theme_color": "#8b7355",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23e8dcc8' width='192' height='192'/><text x='50%' y='55%' font-size='100' font-weight='bold' fill='%238b7355' text-anchor='middle' dominant-baseline='middle'>👨‍🍳</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%23e8dcc8' width='512' height='512'/><text x='50%' y='55%' font-size='280' font-weight='bold' fill='%238b7355' text-anchor='middle' dominant-baseline='middle'>👨‍🍳</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "lifestyle"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%23faf6f1' width='540' height='720'/><text x='50%' y='60%' font-size='80' text-anchor='middle' dominant-baseline='middle'>Las Recetas de Mamá</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Comidas",
+      "short_name": "Comidas",
+      "description": "Ver recetas de comidas",
+      "url": "./index.html?category=comidas",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23d4a574' width='192' height='192'/><text x='50%' y='55%' font-size='100' text-anchor='middle' dominant-baseline='middle'>🍲</text></svg>",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Masas",
+      "short_name": "Masas",
+      "description": "Ver recetas de masas",
+      "url": "./index.html?category=masas",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23c9a778' width='192' height='192'/><text x='50%' y='55%' font-size='100' text-anchor='middle' dominant-baseline='middle'>🥐</text></svg>",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Dulces",
+      "short_name": "Dulces",
+      "description": "Ver recetas de dulces",
+      "url": "./index.html?category=dulces",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23d9b8a0' width='192' height='192'/><text x='50%' y='55%' font-size='100' text-anchor='middle' dominant-baseline='middle'>🍰</text></svg>",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Bebidas",
+      "short_name": "Bebidas",
+      "description": "Ver recetas de bebidas",
+      "url": "./index.html?category=bebidas",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%239cafe0' width='192' height='192'/><text x='50%' y='55%' font-size='100' text-anchor='middle' dominant-baseline='middle'>☕</text></svg>",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

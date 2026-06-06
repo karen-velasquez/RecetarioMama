@@ -1,0 +1,161 @@
+{
+  "masas": [
+    {
+      "id": "cunape",
+      "nombre": "Cuñapé",
+      "categoria": "masas",
+      "tiempo": "30 minutos",
+      "dificultad": "Fácil",
+      "porciones": 12,
+      "ingredientes": [
+        "3 tazas de yuca rallada",
+        "200 gramos de queso fresco",
+        "2 huevos",
+        "1 cebolla pequeña picada",
+        "Sal al gusto",
+        "Pimienta",
+        "Manteca o aceite"
+      ],
+      "preparacion": [
+        "Exprimir bien la yuca rallada para quitar exceso de humedad.",
+        "Rallar el queso fresco finamente.",
+        "Mezclar yuca, queso, cebolla y huevos en un tazón.",
+        "Sazonar con sal y pimienta.",
+        "Dejar reposar 5 minutos.",
+        "Formar bolitas del tamaño de una nuez.",
+        "Calentar manteca o aceite en sartén.",
+        "Freír hasta dorar uniformemente.",
+        "Retirar sobre papel absorbente."
+      ],
+      "consejos": [
+        "Secar muy bien la yuca para que quede crujiente.",
+        "Servir caliente para mejor textura.",
+        "Se pueden hacer con anticipación y recalentar al horno."
+      ],
+      "notasFamiliares": "Típico de Paraguay. Mamá los hacía para cada fiesta. Ahora los hago para mis hijos y transmito la tradición.",
+      "destacada": true,
+      "audioFile": "cunape.mp3"
+    },
+    {
+      "id": "empanadas",
+      "nombre": "Empanadas Criollas",
+      "categoria": "masas",
+      "tiempo": "120 minutos",
+      "dificultad": "Media",
+      "porciones": 24,
+      "ingredientes": [
+        "4 tazas de harina",
+        "150 gramos de manteca",
+        "1 huevo",
+        "Agua tibia",
+        "Sal",
+        "500 gramos de carne molida",
+        "1 cebolla grande",
+        "2 papas medianas",
+        "1 ají rojo",
+        "2 huevos duros",
+        "Aceitunas",
+        "Comino"
+      ],
+      "preparacion": [
+        "Preparar masa: mezclar harina con sal, incorporar manteca.",
+        "Agregar huevo y agua tibia hasta formar masa elástica.",
+        "Dejar reposar 30 minutos cubierta.",
+        "Para el relleno: sofreír cebolla y ajo.",
+        "Agregar carne molida y cocinar.",
+        "Incorporar papas cortadas en cubos pequeños.",
+        "Añadir ají, comino y cocinar hasta que papas estén blandas.",
+        "Dejar enfriar el relleno.",
+        "Estirar masa y cortarla en círculos.",
+        "Rellenar cada círculo con mezcla y huevo duro.",
+        "Cerrar los bordes presionando con tenedor.",
+        "Freír o hornear hasta dorar."
+      ],
+      "consejos": [
+        "La masa debe reposar para ser más fácil de trabajar.",
+        "Relleno frío evita que la masa se rompa.",
+        "Se congelan perfectamente antes o después de cocidas."
+      ],
+      "notasFamiliares": "Receta familiar que lleva tres generaciones. Cada una le agrega su toque personal de especias.",
+      "destacada": false
+    },
+    {
+      "id": "arepas",
+      "nombre": "Arepas Rellenas",
+      "categoria": "masas",
+      "tiempo": "45 minutos",
+      "dificultad": "Fácil",
+      "porciones": 8,
+      "ingredientes": [
+        "2 tazas de harina de maíz precocida",
+        "1.5 tazas de agua tibia",
+        "1 cucharadita de sal",
+        "Aceite para freír",
+        "Queso blanco fresco",
+        "Jamón rebanado",
+        "Aguacate"
+      ],
+      "preparacion": [
+        "Mezclar harina de maíz con agua tibia y sal.",
+        "Dejar reposar 5 minutos.",
+        "Amasar bien hasta obtener consistencia uniforme.",
+        "Dividir en 8 porciones.",
+        "Aplanar entre dos plásticos formando círculos.",
+        "Hacer un corte lateral sin abrir completamente.",
+        "Introducir relleno: queso, jamón, aguacate.",
+        "Calentar aceite en sartén.",
+        "Freír hasta dorar ambos lados.",
+        "Servir caliente."
+      ],
+      "consejos": [
+        "No abrir completamente la arepa para mantener el relleno.",
+        "Servir inmediatamente después de freír.",
+        "Se pueden rellenar con diferentes ingredientes según preferencia."
+      ],
+      "notasFamiliares": "De la abuela venezolana de papá. Todos las pidieron para el desayuno de los domingos."
+    },
+    {
+      "id": "alfajores-maicena",
+      "nombre": "Alfajores de Maicena",
+      "categoria": "masas",
+      "tiempo": "20 minutos de horneado",
+      "dificultad": "Media",
+      "porciones": "24 alfajores aproximadamente",
+      "ingredientes": [
+        "2 tazas de maicena",
+        "1 taza de harina cernida",
+        "4 huevos",
+        "3/4 taza de azúcar molida",
+        "3 cucharillas de polvo Royal",
+        "5 cucharadas de margarina",
+        "Jugo de medio limón",
+        "Ralladura de la cáscara de medio limón",
+        "1 frasco de dulce de leche",
+        "Leche diluida, la necesaria",
+        "1/2 taza de coco rallado",
+        "Una pizca de sal"
+      ],
+      "preparacion": [
+        "Batir las yemas de los huevos hasta obtener una mezcla cremosa.",
+        "Agregar la margarina y mezclar con una espátula de madera, procurando mantener la preparación cremosa.",
+        "Incorporar la harina, la maicena, el polvo Royal y la sal.",
+        "Formar una masa suave alternando el amasado con pequeñas cantidades de leche, el jugo de limón y la ralladura.",
+        "Estirar la masa con un uslero hasta alcanzar un grosor de aproximadamente medio centímetro.",
+        "Cortar la masa con moldes redondos.",
+        "Colocar las porciones en una lata de horno previamente enmantecada, dejando un centímetro de separación entre cada una.",
+        "Hornear a temperatura media durante aproximadamente 20 minutos.",
+        "Retirar del horno y dejar enfriar completamente.",
+        "Unir las tapas de dos en dos por la parte plana utilizando dulce de leche.",
+        "Cubrir los bordes con coco rallado para decorar."
+      ],
+      "consejos": [
+        "No dorar demasiado las tapas para conservar su textura suave.",
+        "Si la masa está seca, agregar leche poco a poco.",
+        "Dejar enfriar completamente antes de rellenar."
+      ],
+      "notasFamiliares": "Receta tradicional de alfajores de maicena rellenos con dulce de leche y decorados con coco rallado.",
+      "destacada": false,
+      "audioFile": null
+    }
+  ]
+}

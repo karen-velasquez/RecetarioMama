@@ -1,0 +1,126 @@
+{
+  "dulces": [
+    {
+      "id": "flan",
+      "nombre": "Flan Casero",
+      "categoria": "dulces",
+      "tiempo": "90 minutos",
+      "dificultad": "Media",
+      "porciones": 8,
+      "ingredientes": [
+        "1 taza de azúcar",
+        "6 huevos",
+        "1 lata de leche condensada",
+        "1 lata de leche evaporada",
+        "1 cucharada de vainilla",
+        "Pizca de sal",
+        "Agua para el caramelo"
+      ],
+      "preparacion": [
+        "Precalentar horno a 350°F.",
+        "Preparar caramelo: calentar 1 taza de azúcar en sartén.",
+        "Cuando se forme caramelo ámbar, verter en molde para flan.",
+        "Cubrir todo el fondo y paredes.",
+        "Mezclar huevos en licuadora.",
+        "Agregar leche condensada, evaporada y vainilla.",
+        "Batir bien hasta mezcla homogénea.",
+        "Colar la mezcla para eliminar burbujas.",
+        "Verter en molde preparado.",
+        "Colocar en baño de agua.",
+        "Hornear 50-60 minutos hasta que esté cuajado pero ligeramente trémolo.",
+        "Enfriar completamente.",
+        "Refrigerar al menos 4 horas antes de servir."
+      ],
+      "consejos": [
+        "El flan debe temblar ligeramente al sacarlo del horno.",
+        "No cocerlo demasiado o quedará seco.",
+        "Pasar cuchillo alrededor antes de desmoldar.",
+        "Servir bien frío con caramelo que baja por los lados."
+      ],
+      "notasFamiliares": "Postre de domingo en nuestra casa durante décadas. Mamá lo hacía perfecto siempre. Ahora es el favorito de los nietos.",
+      "destacada": true
+    },
+    {
+      "id": "budin-pan",
+      "nombre": "Budín de Pan",
+      "categoria": "dulces",
+      "tiempo": "75 minutos",
+      "dificultad": "Media",
+      "porciones": 10,
+      "ingredientes": [
+        "400 gramos de pan tostado o duro",
+        "1 litro de leche",
+        "150 gramos de azúcar",
+        "4 huevos",
+        "100 gramos de pasas",
+        "50 gramos de nueces picadas",
+        "2 manzanas peladas y cortadas",
+        "1 cucharadita de canela",
+        "1 cucharadita de vainilla",
+        "Mantequilla para engrasar",
+        "Azúcar y canela para espolvorear"
+      ],
+      "preparacion": [
+        "Cortar pan en cubos pequeños.",
+        "Calentar leche y verter sobre pan.",
+        "Dejar reposar 15 minutos.",
+        "Mezclar azúcar con huevos hasta blanquecino.",
+        "Incorporar pan remojado a la mezcla de huevos.",
+        "Agregar pasas, nueces, manzanas, canela y vainilla.",
+        "Mezclar bien.",
+        "Engrasar molde rectangular.",
+        "Verter mezcla.",
+        "Espolvorear azúcar y canela en la superficie.",
+        "Hornear a 180°C por 45-50 minutos.",
+        "Debe lucir dorado y firme al tacto."
+      ],
+      "consejos": [
+        "Se puede preparar con pan de cualquier tipo.",
+        "Agregar frutas secas según preferencia.",
+        "Se sirve tibio o a temperatura ambiente."
+      ],
+      "notasFamiliares": "Mamá lo hacía cuando había pan duro en casa. Nada se botaba. Enseñanza de no desperdiciar fue fundamental en su vida."
+    },
+    {
+      "id": "torta-chocolate",
+      "nombre": "Torta de Chocolate Casera",
+      "categoria": "dulces",
+      "tiempo": "60 minutos",
+      "dificultad": "Fácil",
+      "porciones": 12,
+      "ingredientes": [
+        "2 tazas de harina",
+        "1 taza de azúcar",
+        "150 gramos de chocolate en polvo",
+        "2 cucharaditas de polvo de hornear",
+        "1 cucharadita de bicarbonato",
+        "Pizca de sal",
+        "3 huevos",
+        "1 taza de leche",
+        "100 gramos de mantequilla derretida",
+        "1 cucharadita de vainilla",
+        "Agua caliente"
+      ],
+      "preparacion": [
+        "Precalentar horno a 180°C.",
+        "Engrasar y enharinar molde redondo.",
+        "Mezclar harina, azúcar, chocolate, polvo de hornear, bicarbonato y sal.",
+        "En otro tazón, batir huevos.",
+        "Agregar leche, mantequilla y vainilla a los huevos.",
+        "Incorporar mezcla líquida a mezcla seca.",
+        "Batir hasta mezcla homogénea.",
+        "Verter agua caliente (mezcla quedará líquida).",
+        "Verter en molde.",
+        "Hornear 35-40 minutos hasta que palillo salga limpio.",
+        "Enfriar en molde 10 minutos.",
+        "Desmoldar y enfriar completamente."
+      ],
+      "consejos": [
+        "La mezcla debe quedar líquida, es normal.",
+        "No abrir horno antes de 30 minutos.",
+        "Se puede cubrir con chocolate derretido o crema."
+      ],
+      "notasFamiliares": "Cumpleaños de todos los nietos en la casa. Mamá la hacía con amor y dedicación. Tradición que continúa."
+    }
+  ]
+}

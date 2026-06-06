@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Meta información básica -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO -->
+  <title>Las Recetas de Mamá - Recetario Digital Familiar</title>
+  <meta name="description" content="Un recetario digital elegante con las recetas más queridas y tradicionales de la familia. Recetas de comidas, masas, dulces y bebidas paso a paso.">
+  <meta name="keywords" content="recetas, cocina, recetario, comida tradicional, recetas familiares">
+  <meta name="author" content="Familia">
+  <meta name="language" content="es">
+  
+  <!-- PWA -->
+  <meta name="theme-color" content="#8b7355">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Recetas de Mamá">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='50' font-size='80' text-anchor='middle' dominant-baseline='central'>👨‍🍳</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect fill='%23e8dcc8' width='180' height='180'/><text x='50%' y='50%' font-size='100' text-anchor='middle' dominant-baseline='central'>👨‍🍳</text></svg>">
+  
+  <!-- Manifest -->
+  <link rel="manifest" href="./manifest.json">
+  
+  <!-- Tipografías elegantes (estética de cuaderno de recetas heredado) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="./css/styles.css">
+  
+  <!-- Color scheme -->
+  <meta name="color-scheme" content="light dark">
+  
+  <!-- Open Graph (Redes sociales) -->
+  <meta property="og:title" content="Las Recetas de Mamá">
+  <meta property="og:description" content="Un recetario digital elegante con las recetas más queridas y tradicionales">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karen-velasquez.github.io/RecetarioMama/">
+  <meta property="og:image" content="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'><rect fill='%23e8dcc8' width='1200' height='630'/><text x='600' y='315' font-size='200' text-anchor='middle' dominant-baseline='central'>👨‍🍳 Las Recetas de Mamá</text></svg>">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Las Recetas de Mamá">
+  <meta name="twitter:description" content="Recetario digital familiar">
+  
+  <!-- Noscript fallback -->
+  <noscript>
+    <p style="font-size: 22px; color: #c9744f; text-align: center; padding: 40px;">
+      Esta aplicación requiere JavaScript para funcionar. Por favor, habilita JavaScript en tu navegador.
+    </p>
+  </noscript>
+</head>
+<body>
+  <!-- Skip to content link (Accesibilidad) -->
+  <a href="#main-content" class="skip-to-content">Ir al contenido principal</a>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header-content">
+      <a href="#" class="header-title" data-nav="home" title="Ir a página principal">
+        👨‍🍳 Las Recetas de Mamá
+      </a>
+      
+      <nav class="nav" role="navigation" aria-label="Navegación principal">
+        <a href="#" class="nav-link active" data-nav="home">🏠 Inicio</a>
+        <a href="#" class="nav-link" data-nav="category-comidas">🍲 Comidas</a>
+        <a href="#" class="nav-link" data-nav="category-masas">🥐 Masas</a>
+        <a href="#" class="nav-link" data-nav="category-dulces">🍰 Dulces</a>
+        <a href="#" class="nav-link" data-nav="category-bebidas">☕ Bebidas</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main id="main-content" class="container" role="main">
+    <!-- El contenido se renderizará aquí dinámicamente -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="footer-text">
+        <strong>Las Recetas de Mamá</strong><br>
+        Un recetario digital que preserva y celebra la tradición culinaria familiar.<br>
+        Hecho con ❤️ para mantener viva la herencia de nuestras mamás y abuelas.<br>
+        <br>
+        <small>© 2026 - Hecho en familia |
+        <a href="#" onclick="app.renderHome(); return false;">Volver al inicio</a></small>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- Services (capa de datos desacoplada) -->
+  <script src="./js/RecipeService.js"></script>
+  <script src="./js/AudioService.js"></script>
+  <script src="./js/FavoritesService.js"></script>
+  
+  <!-- Utilidades -->
+  <script src="./js/utils.js"></script>
+  
+  <!-- Aplicación principal -->
+  <script src="./js/app.js"></script>
+</body>
+</html>
